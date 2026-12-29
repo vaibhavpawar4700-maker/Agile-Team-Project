@@ -1,6 +1,5 @@
 # Agile-Team-Project
 Mini project for Agile practical
-# Agile Team Project
 ## Project Description
 This is a mini project developed as part of the Agile Processes practical.
 ## Project Objective
